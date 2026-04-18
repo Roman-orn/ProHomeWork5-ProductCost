@@ -26,6 +26,18 @@ public class Product {
 
     @Override
     public String toString(){
-        return "";
+        StringBuilder sb = new StringBuilder();
+        sb.append("Product: ");
+        sb.append(name);
+        sb.append(", quota is ");
+        sb.append(quota);
+        sb.append(" ");
+        sb.append(Constants.MEASURE);
+        sb.append(", price is ");
+        sb.append(Constants.CURRENCY);
+        sb.append(" ");
+        sb.append(price);
+        sb.append(".");
+        return sb.toString();
     }
 }
