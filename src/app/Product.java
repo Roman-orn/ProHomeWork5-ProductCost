@@ -3,8 +3,8 @@ package app;
 public class Product {
 
     String name;
-    int quota;
-    double price;
+    private final int quota;
+    private final double price;
 
     public Product(String name, int quota, double price){
         this.name = name;
