@@ -2,7 +2,7 @@ package app;
 
 public class Product {
 
-    String name;
+    private final String name;
     private final int quota;
     private final double price;
 
